@@ -1,0 +1,9 @@
+id: 7
+titulo: Fluxo da locação - retirada, devolução e multa por atraso
+descricao-curta: O sistema só faz reservas; falta controlar o resto da locação.
+tipo: FEATURE
+nivel: DIFICIL
+tags: [maquina-de-estados, regras-de-negocio, calculos-financeiros]
+java: 25
+tempo-estimado-horas: 6
+empresa: RotaLivre
